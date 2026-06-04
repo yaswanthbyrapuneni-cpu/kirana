@@ -1,0 +1,13 @@
+project_id = "yzvxoezffmlptmwwfwgq"
+
+[functions.create-subscription]
+verify_jwt = false
+
+[functions.whatsapp-webhook]
+verify_jwt = false
+
+[functions.razorpay-webhook]
+verify_jwt = false
+
+[functions.process-whatsapp-outbox]
+verify_jwt = false

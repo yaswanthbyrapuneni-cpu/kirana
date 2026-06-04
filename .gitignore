@@ -1,0 +1,54 @@
+# ── Node / envalues-main ─────────────────────────────────────────────────────
+node_modules/
+dist/
+dist-ssr/
+build/
+coverage/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+bun.lock
+bun.lockb
+
+# ── Python / kirana_whatsapp ─────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+.mypy_cache/
+
+# ── Secrets — never commit ───────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+*.local
+
+# ── Supabase local state ─────────────────────────────────────────────────────
+supabase/.temp/
+supabase/.branches/
+
+# ── Editor / OS ──────────────────────────────────────────────────────────────
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.suo
+*.sw?
+
+# ── Local AI / tooling artifacts ─────────────────────────────────────────────
+graphify-out/
+.graphify*
+.claude/
+.codex/
+.superpowers/
+*.webm
+*.docx
